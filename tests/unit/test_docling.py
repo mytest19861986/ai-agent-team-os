@@ -1,6 +1,7 @@
 """Docling is optional: used when installed, falls back to pypdf otherwise."""
 
 from __future__ import annotations
+
 import sys
 import types
 
