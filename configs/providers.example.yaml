@@ -1,0 +1,76 @@
+# Example provider configuration. Copy values into the UI/API or .env.
+# Never commit real keys or cookies.
+
+browser:
+  chatgpt:
+    service: chatgpt
+    kind: browser
+    label: Personal ChatGPT
+    config:
+      base_url: https://chatgpt.com/
+      new_chat_url: https://chatgpt.com/
+      # Overrides are optional; defaults live in providers/profiles.py.
+      selectors:
+        composer: "#prompt-textarea"
+        send: "button[data-testid='send-button']"
+        response: "[data-message-author-role='assistant']"
+        logged_in: "[data-testid='profile-button']"
+        logged_out: "a[href*='auth']"
+        file_input: "input[type='file']"
+
+api:
+  openai:
+    service: openai
+    kind: api
+    label: OpenAI
+    config:
+      base_url: https://api.openai.com/v1
+      model: gpt-4o-mini
+      api_style: openai
+      max_tokens: 4096
+      temperature: 0.2
+    # api_key: use the UI/API; it is encrypted at rest, never written here.
+
+  anthropic:
+    service: anthropic
+    kind: api
+    label: Anthropic
+    config:
+      base_url: https://api.anthropic.com/v1
+      model: claude-3-5-sonnet-latest
+      api_style: anthropic
+      max_tokens: 4096
+
+  dashscope_qwen:
+    service: qwen
+    kind: api
+    label: Qwen
+    config:
+      base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+      model: qwen-plus
+      api_style: openai
+
+ollama:
+  local:
+    service: ollama
+    kind: ollama
+    label: Local Ollama
+    config:
+      base_url: http://localhost:11434
+      model: llama3.1:8b
+
+manual:
+  human:
+    service: manual
+    kind: manual
+    label: Human fallback
+    config: {}
+
+# TESTS/DEMO ONLY
+scripted:
+  demo:
+    service: scripted
+    kind: scripted
+    label: SIMULATED (tests only)
+    config:
+      scenario: todo_demo

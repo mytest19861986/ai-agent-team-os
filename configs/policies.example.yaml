@@ -1,0 +1,24 @@
+# Example security policy. The runtime settings can be edited from the Security page.
+approval_policy:
+  delete_project: true
+  delete_outside_workspace: true
+  external_send: true
+  payment: true
+  publish: true
+  provider_secret_change: true
+
+human_approval_required: true
+sandbox:
+  mode: local          # local | docker
+  network: none         # none | allowlist
+  timeout_s: 120
+  memory_mb: 1024
+  allow_hosts: []       # used only in docker allowlist mode
+workflow:
+  max_fix_attempts: 3
+  max_phase_attempts: 3
+  discussion_rounds: 2
+  context_max_chars: 24000
+  max_provider_calls_per_project: 200
+  max_messages_per_project: 600
+  default_max_minutes: 90

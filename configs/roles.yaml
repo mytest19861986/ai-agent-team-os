@@ -1,0 +1,76 @@
+# Role defaults (documentation mirror of core/roles.py)
+# The runtime source of truth is core/roles.py. Do not duplicate logic here.
+roles:
+  project_manager:
+    name: Project Manager
+    name_fa: مدیر پروژه
+    default_service: chatgpt
+    tools: [planning, task_board, messaging, memory]
+    permissions: [task.create, task.assign, task.priority, message.broadcast, plan.update]
+    max_parallel_tasks: 1
+  product_manager:
+    name: Product Manager
+    name_fa: مدیر محصول
+    default_service: chatgpt
+    tools: [documents, messaging, memory]
+    permissions: [requirements.write, message.broadcast]
+  software_architect:
+    name: Software Architect
+    name_fa: معمار نرم‌افزار
+    default_service: claude
+    tools: [files.read, messaging, memory]
+    permissions: [architecture.write, message.broadcast]
+  research_agent:
+    name: Research Agent
+    name_fa: عامل تحقیق
+    default_service: gemini
+    tools: [web_search, documents, messaging, memory]
+    permissions: [research.read, message.broadcast]
+  frontend_developer:
+    name: Frontend Developer
+    name_fa: توسعه‌دهنده فرانت‌اند
+    default_service: qwen
+    tools: [files.read, files.write, sandbox.execute, messaging, memory]
+    permissions: [files.write, sandbox.execute, message.broadcast]
+  backend_developer:
+    name: Backend Developer
+    name_fa: توسعه‌دهنده بک‌اند
+    default_service: qwen
+    tools: [files.read, files.write, sandbox.execute, messaging, memory]
+    permissions: [files.write, sandbox.execute, message.broadcast]
+  database_engineer:
+    name: Database Engineer
+    name_fa: مهندس پایگاه داده
+    default_service: deepseek
+    tools: [files.read, files.write, sandbox.execute, messaging, memory]
+    permissions: [files.write, sandbox.execute, message.broadcast]
+  devops_engineer:
+    name: DevOps Engineer
+    name_fa: مهندس DevOps
+    default_service: deepseek
+    tools: [files.read, files.write, sandbox.execute, messaging, memory]
+    permissions: [files.write, sandbox.execute, message.broadcast]
+  security_engineer:
+    name: Security Engineer
+    name_fa: مهندس امنیت
+    default_service: deepseek
+    tools: [files.read, sandbox.execute, messaging, memory]
+    permissions: [security.review, message.broadcast]
+  qa_engineer:
+    name: QA Engineer
+    name_fa: مهندس تست
+    default_service: gemini
+    tools: [files.read, files.write, sandbox.execute, messaging, memory]
+    permissions: [files.write, sandbox.execute, message.broadcast]
+  code_reviewer:
+    name: Code Reviewer
+    name_fa: بازبین کد
+    default_service: deepseek
+    tools: [files.read, messaging, memory]
+    permissions: [review.write, message.broadcast]
+  documentation_writer:
+    name: Documentation Writer
+    name_fa: مستندساز
+    default_service: gemini
+    tools: [files.read, files.write, messaging, memory]
+    permissions: [docs.write, message.broadcast]
