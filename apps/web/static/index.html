@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>AI Agent Team OS</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">AI</div>
+        <div class="brand-text">
+          <strong>Agent Team OS</strong>
+          <span>پلتفرم تیم هوش مصنوعی</span>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-route="dashboard"><span data-icon="dashboard"></span><b>داشبورد</b></a>
+        <a href="#/projects" data-route="projects"><span data-icon="folder"></span><b>پروژه‌ها</b></a>
+        <a href="#/workflow" data-route="workflow"><span data-icon="workflow"></span><b>مدیریت گردش کار</b></a>
+        <a href="#/team" data-route="team"><span data-icon="users"></span><b>ایجنت‌ها و تیم</b></a>
+        <a href="#/accounts" data-route="accounts"><span data-icon="plug"></span><b>حساب‌های هوش مصنوعی</b></a>
+        <a href="#/browser" data-route="browser"><span data-icon="browser"></span><b>مرورگر داخلی</b></a>
+        <a href="#/chat" data-route="chat"><span data-icon="chat"></span><b>گفت‌وگوی تیم</b></a>
+        <a href="#/activity" data-route="activity"><span data-icon="activity"></span><b>فعالیت زنده</b></a>
+        <a href="#/tasks" data-route="tasks"><span data-icon="tasks"></span><b>تابلو وظایف</b></a>
+        <a href="#/files" data-route="files"><span data-icon="files"></span><b>فایل و کد</b></a>
+        <a href="#/terminal" data-route="terminal"><span data-icon="terminal"></span><b>ترمینال</b></a>
+        <a href="#/memory" data-route="memory"><span data-icon="brain"></span><b>حافظه و اسناد</b></a>
+        <a href="#/logs" data-route="logs"><span data-icon="logs"></span><b>لاگ‌ها</b></a>
+        <a href="#/evaluation" data-route="evaluation"><span data-icon="chart"></span><b>ارزیابی</b></a>
+        <a href="#/security" data-route="security"><span data-icon="shield"></span><b>امنیت</b></a>
+        <a href="#/settings" data-route="settings"><span data-icon="settings"></span><b>تنظیمات سیستم</b></a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="connection"><span class="dot" id="conn-dot"></span><span id="conn-text">در حال اتصال…</span></div>
+        <div class="version">AITOS v0.1 · self-hosted</div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-menu" id="menu-btn" aria-label="منو">☰</button>
+        <div class="page-heading">
+          <h1 id="page-title">داشبورد</h1>
+          <p id="page-subtitle">نمای واقعی پروژه‌ها، ایجنت‌ها و اجرای خودمختار</p>
+        </div>
+        <div class="top-actions">
+          <span class="chip danger hidden" id="emergency-chip">توقف اضطراری فعال است</span>
+          <button class="btn ghost" id="refresh-btn">به‌روزرسانی</button>
+          <button class="btn primary" id="new-project-btn">پروژه جدید</button>
+        </div>
+      </header>
+      <main class="view" id="view">
+        <div class="loading"><div class="spinner"></div><p>در حال بارگذاری داشبورد…</p></div>
+      </main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="/static/app.js" defer></script>
+  <script src="/static/pages.js" defer></script>
+</body>
+</html>
