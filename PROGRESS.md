@@ -13,7 +13,7 @@
 | 6 — UI | ✅ Done | 16 Persian RTL pages, SSE, integrated browser, terminal, evaluation. |
 | 7 — Advanced integrations | ✅ Done for testable scope | Ollama adapter; evaluation runner, trace export, backup, webhook channels, voice notes/STT/TTS, optional LangGraph and Docling. CUA/OpenHands/Pipecat/AstrBot remain documented boundaries. |
 | 8 — Quality/security | ✅ Done for scope | 40 tests; real Chromium; sandbox; token; approvals; emergency stop; signed/redacted webhooks; SQLite snapshot restore. |
-| 9 — Final delivery | ✅ Done for offline scope | Docs, ADRs, Docker assets, packaged zip. GitHub repo creation is blocked by the plugin authorization (user must create it manually before the push). |
+| 9 — Final delivery | ✅ Done | Docs, ADRs, Docker assets, packaged zip. Published to GitHub: https://github.com/mytest19861986/ai-agent-team-os (152 files, 40/40 tests passing). |
 
 ## Final acceptance checklist
 
