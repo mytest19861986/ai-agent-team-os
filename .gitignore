@@ -1,0 +1,35 @@
+# runtime data (sessions, profiles, workspaces, db) - never commit
+var/
+data/
+*.db
+*.db-journal
+*.sqlite3
+
+# secrets
+.env
+*.key
+sessions/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# node (reserved for future dashboard build tooling)
+node_modules/
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
